@@ -6,4 +6,8 @@
 <resources>
     <!-- About device screen, vendor security patch -->
     <string name="vendor_security_patch">Vendor security patch level</string>
+
+    <!-- PIN scramble -->
+    <string name="unlock_scramble_pin_layout_title">Scramble layout</string>
+    <string name="unlock_scramble_pin_layout_summary">Scramble PIN layout when unlocking device</string>
 </resources>
