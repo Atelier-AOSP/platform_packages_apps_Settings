@@ -6,4 +6,8 @@
 <resources>
     <!-- About device screen, vendor security patch -->
     <string name="vendor_security_patch">Vendor security patch level</string>
+
+    <!-- Lock screen power menu preference. Powering off or restarting will require authentication. [CHAR LIMIT=None] -->
+    <string name="lockscreen_power_menu_require_unlock_title">Lock power off and restart</string>
+    <string name="lockscreen_power_menu_require_unlock_summary">Require unlock to power off or restart from the lock screen</string>
 </resources>
