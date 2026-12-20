@@ -53,9 +53,9 @@ public class PinScramblePreferenceController extends AbstractPreferenceControlle
 
     @Override
     public void updateState(Preference preference) {
-        ((TwoStatePreference) preference).setChecked(Settings.System.getInt(
+        ((TwoStatePreference) preference).setChecked(Settings.Secure.getInt(
                 mContext.getContentResolver(),
-                Settings.System.LOCKSCREEN_PIN_SCRAMBLE_LAYOUT,
+                Settings.Secure.LOCKSCREEN_SCRAMBLE_PIN_LAYOUT,
                 0) == 1);
     }
 
@@ -68,9 +68,9 @@ public class PinScramblePreferenceController extends AbstractPreferenceControlle
 
     @Override
     public boolean onPreferenceChange(Preference preference, Object newValue) {
-        Settings.System.putInt(
+        Settings.Secure.putInt(
                 mContext.getContentResolver(),
-                Settings.System.LOCKSCREEN_PIN_SCRAMBLE_LAYOUT,
+                Settings.Secure.LOCKSCREEN_SCRAMBLE_PIN_LAYOUT,
                 (Boolean) newValue ? 1 : 0);
         return true;
     }
